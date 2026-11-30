@@ -1,0 +1,81 @@
+{
+  "layout": "rows",
+  "headline": "9 steps to a sheet",
+  "highlight": "like this one",
+  "sub": [
+    "Built in code, not drawn by AI.",
+    "A script checks every word."
+  ],
+  "byline": "Don Proudfoot",
+  "box_label": "Your part",
+  "groups": [
+    {
+      "name": "Plan it",
+      "colour": "emerald",
+      "items": [
+        {
+          "title": "Pick a list post",
+          "line": "Start from a post that already has 6 to 12 points.",
+          "box": "choose the post"
+        },
+        {
+          "title": "Find 3 groups",
+          "line": "Groups, levels or steps. If you can't name them, it's two sheets.",
+          "box": "name the groups"
+        },
+        {
+          "title": "Add the honest line",
+          "line": "Each block ends on what a person still does.",
+          "box": "be honest about it"
+        }
+      ]
+    },
+    {
+      "name": "Build it",
+      "colour": "sun",
+      "items": [
+        {
+          "title": "One words file",
+          "line": "Every word goes in one file. The design never changes.",
+          "box": "write the words"
+        },
+        {
+          "title": "Claude builds the page",
+          "line": "One web page in your fonts and colours, 1080 by 1350.",
+          "box": "set your colours once"
+        },
+        {
+          "title": "Take the picture",
+          "line": "A script photographs the page at double size, so it zooms.",
+          "box": "run one command"
+        }
+      ]
+    },
+    {
+      "name": "Check it",
+      "colour": "coral",
+      "items": [
+        {
+          "title": "Fit check",
+          "line": "The page flags any line that spills out of its box.",
+          "box": "cut words, never shrink them"
+        },
+        {
+          "title": "Word check",
+          "line": "Every word on the page comes from your file. Nothing extra.",
+          "box": "fix what it finds"
+        },
+        {
+          "title": "Caption walks it",
+          "line": "The post goes through the sheet in the same order.",
+          "box": "write the caption"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "rule": "Want the kit free?",
+    "rule_hi": "Comment KIT.",
+    "ask": "I'll send it to you. Follow Don Proudfoot for the next one."
+  }
+}

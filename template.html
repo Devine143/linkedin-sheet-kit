@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<title>{{TITLE}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@500;600;700;800&display=block" rel="stylesheet">
+<style>
+:root{--paper:#fffdf8;--ink:#10241c;--soft:#33463d;--emerald:#047857;--sun:#f5c542;--coral:#ff7a59;--sand:#f4eada}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--paper);color:var(--ink);font-family:Figtree,system-ui,sans-serif;padding:40px 44px 36px;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+header h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:82px;line-height:.98;letter-spacing:-.025em}
+header h1 mark{background:var(--sun);color:var(--ink);padding:0 14px 4px;border:4px solid var(--ink);border-radius:18px;box-shadow:6px 6px 0 var(--ink);display:inline-block;transform:rotate(-1.2deg);margin-left:2px}
+header .sub{display:flex;justify-content:space-between;align-items:flex-end;margin-top:22px;gap:24px}
+header .sub p{font-size:27px;font-weight:600;color:var(--soft);line-height:1.25}
+header .sub .by{font-size:19px;font-weight:700;white-space:nowrap;border:3px solid var(--ink);border-radius:999px;padding:6px 16px;background:#fff}
+main{flex:1;display:flex;margin-top:26px;min-height:0}
+.tray h2{font-size:0}
+.tab i{font-style:normal}
+.tab{display:inline-block;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:25px;letter-spacing:.01em;text-transform:uppercase;border:3px solid var(--ink);border-radius:999px;padding:5px 20px 6px;box-shadow:4px 4px 0 var(--ink)}
+.emerald .tab,.emerald .num{background:var(--emerald);color:var(--paper)}
+.sun .tab,.sun .num{background:var(--sun);color:var(--ink)}
+.coral .tab,.coral .num{background:var(--coral);color:var(--ink)}
+.card{background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:5px 5px 0 var(--ink)}
+.num{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;border:3px solid var(--ink);border-radius:50%;display:grid;place-items:center;flex:none}
+.card h3{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.01em}
+.card p{font-weight:500;color:var(--soft)}
+.still{background:var(--sand);border:2.5px solid var(--ink);border-radius:12px}
+.still b{display:block;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--emerald)}
+.still span{font-weight:700;display:block}
+
+/* layout: rows. Nine full-width rows in three trays. Reads on a phone without zooming. */
+body.rows main{flex-direction:column;justify-content:space-between;gap:16px}
+body.rows .tray{flex:1;display:flex;gap:14px;min-height:0}
+body.rows .tray h2{flex:none;width:50px;display:flex}
+body.rows .tab{flex:1;font-size:19px;letter-spacing:.04em;padding:0;border-radius:14px;box-shadow:none;display:flex;align-items:center;justify-content:center;overflow:visible}
+body.rows .tab{position:relative;width:50px;flex:none}
+body.rows .tab i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-90deg);white-space:nowrap}
+body.rows .cards{flex:1;display:flex;flex-direction:column;gap:10px;min-width:0}
+body.rows .card{flex:1;display:flex;align-items:center;gap:16px;padding:3px 8px 4px 14px;box-shadow:4px 4px 0 var(--ink)}
+body.rows .num{width:50px;height:50px;font-size:27px}
+body.rows header h1{font-size:74px}
+body.rows header .sub{margin-top:16px}
+body.rows main{margin-top:20px}
+body.rows footer{margin-top:18px}
+body.rows .what{flex:1}
+body.rows .card h3{font-size:25.5px;line-height:1.05}
+body.rows .card p{font-size:19.5px;line-height:1.17;margin-top:2px}
+body.rows .still{width:262px;flex:none;padding:3px 12px 4px;margin:3px 0;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+body.rows .still b{font-size:13px}
+body.rows .still span{font-size:19.5px;line-height:1.15;margin-top:1px}
+
+/* layout: cols. Three trays side by side, the shape of a levels chart. Denser, zoom to read. */
+body.cols main{gap:18px}
+body.cols .tray{flex:1;display:flex;flex-direction:column;gap:14px;background:var(--sand);border:3px solid var(--ink);border-radius:22px;padding:16px 14px 16px;box-shadow:6px 6px 0 var(--ink)}
+body.cols .tray h2{text-align:center}
+body.cols .tab{font-size:21px;padding:5px 14px 6px}
+body.cols .cards{flex:1;display:flex;flex-direction:column;gap:14px}
+body.cols .card{flex:1;display:flex;flex-direction:column;padding:14px 14px 12px;position:relative}
+body.cols .num{width:44px;height:44px;font-size:24px;position:absolute;top:-10px;right:-10px}
+body.cols .what{flex:1}
+body.cols .card h3{font-size:27px;line-height:1.05;padding-right:28px}
+body.cols .card p{font-size:20px;line-height:1.24;margin-top:8px;flex:1}
+body.cols .still{padding:7px 10px 8px;margin-top:8px}
+body.cols .still b{font-size:12.5px}
+body.cols .still span{font-size:19px;line-height:1.15}
+
+footer{margin-top:22px;background:var(--ink);color:var(--paper);border-radius:20px;padding:16px 24px 17px;display:flex;align-items:center;justify-content:space-between;gap:26px}
+footer .rule{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:33px;line-height:1.05;white-space:nowrap}
+footer .rule em{font-style:normal;color:var(--sun)}
+footer .ask{font-size:20px;font-weight:600;line-height:1.25;text-align:right;max-width:400px}
+
+.nb{white-space:nowrap}
+/* number badges in the colour of their group */
+.tray.emerald .num{background:var(--emerald);color:var(--paper)}
+</style>
+</head>
+<body class="{{LAYOUT}}">
+{{BODY}}
+<script>
+/* Fit check: every line of text must sit inside its own box and inside the page.
+   The renderer reads data-fit and fails the build on anything but OK. */
+(function () {
+  const W = 1080, H = 1350, bad = [];
+  const label = el => (el.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 48);
+  function check() {
+    document.querySelectorAll('h1, h2, h3, p, span, b, i, mark, .num').forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      if (r.right > W + 0.5 || r.bottom > H + 0.5 || r.left < -0.5 || r.top < -0.5) bad.push('off the page: ' + label(el));
+      if (el.classList.contains('num')) return;
+      const box = el.parentElement && el.parentElement.closest('.card, .still, .tab, footer, header');
+      if (!box) return;
+      const b = box.getBoundingClientRect();
+      if (r.bottom > b.bottom + 1 || r.right > b.right + 1) bad.push('spills out of its box: ' + label(el));
+    });
+    // No two blocks may overlap: a card squeezed by its neighbours, or a group pushed into the footer.
+    const blocks = Array.from(document.querySelectorAll('header, footer, .tray, .card'));
+    for (let i = 0; i < blocks.length; i++) {
+      for (let j = i + 1; j < blocks.length; j++) {
+        const a = blocks[i], b = blocks[j];
+        if (a.contains(b) || b.contains(a)) continue;
+        const r = a.getBoundingClientRect(), s = b.getBoundingClientRect();
+        const w = Math.min(r.right, s.right) - Math.max(r.left, s.left);
+        const h = Math.min(r.bottom, s.bottom) - Math.max(r.top, s.top);
+        if (w > 1 && h > 1) bad.push('overlaps: ' + label(a.querySelector('h3, h2, h1') || a) + ' / ' + label(b.querySelector('h3, h2, h1') || b));
+      }
+    }
+    document.body.dataset.fit = bad.length ? 'FAIL | ' + Array.from(new Set(bad)).join(' | ') : 'OK';
+  }
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => setTimeout(check, 50));
+})();
+</script>
+</body>
+</html>
